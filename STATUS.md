@@ -1,16 +1,16 @@
 # Playlist status
 
-Last updated: **2026-11-28T10:39:03Z**
+Last updated: **2026-11-29T10:41:46Z**
 
 | Playlist | Streams tested | Working channels |
 |---|---:|---:|
-| India + Pakistan News | 657 | 298 |
-| International Sports | 660 | 290 |
-| India + Pakistan Entertainment | 251 | 119 |
-| World Documentary & Knowledge | 405 | 211 |
-| India + Pakistan Music | 121 | 52 |
-| India + Pakistan Movies | 115 | 55 |
-| India + Pakistan Kids | 19 | 12 |
+| India + Pakistan News | 658 | 298 |
+| International Sports | 660 | 289 |
+| India + Pakistan Entertainment | 252 | 123 |
+| World Documentary & Knowledge | 407 | 212 |
+| India + Pakistan Music | 121 | 54 |
+| India + Pakistan Movies | 115 | 51 |
+| India + Pakistan Kids | 19 | 11 |
 | Madani Channels | 3 | 2 |
 
-Total: **1039** working channels from 2231 streams tested.
+Total: **1040** working channels from 2235 streams tested.
