@@ -1,64 +1,64 @@
 {
-  "updated_at": "2026-12-09T15:06:52Z",
+  "updated_at": "2026-12-10T16:59:40Z",
   "playlists": [
     {
       "file": "news.m3u",
       "title": "India + Pakistan News",
       "streams_tested": 649,
-      "channels_working": 289,
+      "channels_working": 294,
       "channels_unverified": 0,
       "kept_previous": false,
       "top_failures": {
-        "segment HTTP 404": 36,
+        "segment HTTP 404": 35,
         "HTTP 403": 23,
         "unreachable (timed out) after 3 tries": 14,
-        "HTTP 404": 13,
+        "HTTP 404": 11,
         "HTTP 400": 4
       }
     },
     {
       "file": "sports.m3u",
       "title": "International Sports",
-      "streams_tested": 641,
-      "channels_working": 276,
+      "streams_tested": 634,
+      "channels_working": 270,
       "channels_unverified": 0,
       "kept_previous": false,
       "top_failures": {
-        "HTTP 403": 78,
-        "unreachable (timed out) after 3 tries": 55,
-        "HTTP 404": 30,
+        "HTTP 403": 84,
+        "unreachable (timed out) after 3 tries": 57,
+        "HTTP 404": 26,
         "HTTP 400": 15,
-        "unreachable ([Errno 111] Connection refused) after 3 tries": 13
+        "segment HTTP 404": 10
       }
     },
     {
       "file": "entertainment.m3u",
       "title": "India + Pakistan Entertainment",
       "streams_tested": 246,
-      "channels_working": 123,
+      "channels_working": 126,
       "channels_unverified": 0,
       "kept_previous": false,
       "top_failures": {
-        "HTTP 404": 11,
+        "HTTP 404": 13,
         "HTTP 403": 10,
-        "segment HTTP 404": 8,
         "unreachable (timed out) after 3 tries": 7,
-        "HTTP 400": 4
+        "HTTP 400": 4,
+        "HTTP 503 after 3 tries": 2
       }
     },
     {
       "file": "documentary.m3u",
       "title": "World Documentary & Knowledge",
-      "streams_tested": 386,
-      "channels_working": 201,
+      "streams_tested": 376,
+      "channels_working": 199,
       "channels_unverified": 0,
       "kept_previous": false,
       "top_failures": {
-        "HTTP 403": 30,
+        "HTTP 403": 27,
         "unreachable (timed out) after 3 tries": 23,
-        "HTTP 404": 9,
-        "segment HTTP 404": 6,
-        "unreachable ([Errno -2] Name or service not known) after 3 tries": 5
+        "HTTP 404": 7,
+        "unreachable ([Errno -2] Name or service not known) after 3 tries": 5,
+        "segment HTTP 404": 4
       }
     },
     {
@@ -69,24 +69,24 @@
       "channels_unverified": 0,
       "kept_previous": false,
       "top_failures": {
-        "segment HTTP 404": 7,
-        "HTTP 404": 6,
+        "HTTP 404": 7,
         "HTTP 403": 4,
-        "segment URLError": 1,
-        "too little data after 3 tries": 1
+        "segment HTTP 404": 4,
+        "too little data after 3 tries": 1,
+        "unreachable ([Errno 111] Connection refused) after 3 tries": 1
       }
     },
     {
       "file": "movies.m3u",
       "title": "India + Pakistan Movies",
       "streams_tested": 110,
-      "channels_working": 53,
+      "channels_working": 49,
       "channels_unverified": 0,
       "kept_previous": false,
       "top_failures": {
         "HTTP 403": 8,
-        "segment HTTP 404": 4,
-        "unreachable ([Errno -2] Name or service not known) after 3 tries": 2,
+        "segment HTTP 404": 6,
+        "HTTP 404": 2,
         "HTTP 504 after 3 tries": 1,
         "segment HTTP 403": 1
       }
@@ -95,14 +95,12 @@
       "file": "kids.m3u",
       "title": "India + Pakistan Kids",
       "streams_tested": 17,
-      "channels_working": 8,
+      "channels_working": 9,
       "channels_unverified": 0,
       "kept_previous": false,
       "top_failures": {
-        "empty response": 3,
-        "HTTP 404": 1,
-        "unreachable ([Errno 111] Connection refused) after 3 tries": 1,
-        "unreachable (timed out) after 3 tries": 1
+        "unreachable (timed out) after 3 tries": 4,
+        "unreachable ([Errno 111] Connection refused) after 3 tries": 1
       }
     },
     {
