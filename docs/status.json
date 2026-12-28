@@ -1,70 +1,70 @@
 {
-  "updated_at": "2026-12-27T09:01:40Z",
+  "updated_at": "2026-12-28T09:59:28Z",
   "playlists": [
     {
       "file": "news.m3u",
       "title": "India + Pakistan News",
-      "streams_tested": 649,
-      "channels_working": 288,
+      "streams_tested": 632,
+      "channels_working": 289,
       "channels_unverified": 0,
       "kept_previous": false,
       "top_failures": {
         "HTTP 403": 36,
-        "segment HTTP 404": 34,
-        "HTTP 404": 24,
-        "unreachable (timed out) after 3 tries": 14,
-        "HTTP 400": 4
+        "segment HTTP 404": 27,
+        "HTTP 404": 22,
+        "HTTP 401": 2,
+        "segment HTTP 416": 1
       }
     },
     {
       "file": "sports.m3u",
       "title": "International Sports",
-      "streams_tested": 667,
-      "channels_working": 350,
+      "streams_tested": 559,
+      "channels_working": 256,
       "channels_unverified": 0,
       "kept_previous": false,
       "top_failures": {
-        "HTTP 403": 51,
-        "unreachable (timed out) after 3 tries": 47,
-        "HTTP 404": 24,
+        "HTTP 403": 49,
+        "unreachable (timed out) after 3 tries": 43,
+        "HTTP 404": 27,
         "HTTP 400": 13,
-        "segment HTTP 404": 10
+        "unreachable ([Errno -2] Name or service not known) after 3 tries": 9
       }
     },
     {
       "file": "entertainment.m3u",
       "title": "India + Pakistan Entertainment",
-      "streams_tested": 250,
-      "channels_working": 123,
+      "streams_tested": 241,
+      "channels_working": 121,
       "channels_unverified": 0,
       "kept_previous": false,
       "top_failures": {
         "HTTP 403": 17,
-        "HTTP 404": 17,
-        "segment HTTP 404": 7,
-        "unreachable (timed out) after 3 tries": 7,
-        "HTTP 400": 4
+        "HTTP 404": 15,
+        "segment HTTP 404": 5,
+        "unreachable (timed out) after 3 tries": 4,
+        "segment URLError": 1
       }
     },
     {
       "file": "documentary.m3u",
       "title": "World Documentary & Knowledge",
-      "streams_tested": 376,
-      "channels_working": 215,
+      "streams_tested": 355,
+      "channels_working": 200,
       "channels_unverified": 0,
       "kept_previous": false,
       "top_failures": {
-        "unreachable (timed out) after 3 tries": 23,
-        "HTTP 403": 12,
-        "HTTP 404": 6,
+        "unreachable (timed out) after 3 tries": 28,
+        "HTTP 403": 11,
         "segment HTTP 404": 5,
-        "too little data after 3 tries": 3
+        "HTTP 404": 4,
+        "too little data after 3 tries": 4
       }
     },
     {
       "file": "music.m3u",
       "title": "India + Pakistan Music",
-      "streams_tested": 119,
+      "streams_tested": 118,
       "channels_working": 52,
       "channels_unverified": 0,
       "kept_previous": false,
@@ -72,21 +72,20 @@
         "HTTP 403": 7,
         "HTTP 404": 5,
         "segment HTTP 404": 4,
-        "HTTP 502 after 3 tries": 4,
         "too little data after 3 tries": 1
       }
     },
     {
       "file": "movies.m3u",
       "title": "India + Pakistan Movies",
-      "streams_tested": 111,
-      "channels_working": 52,
+      "streams_tested": 108,
+      "channels_working": 50,
       "channels_unverified": 0,
       "kept_previous": false,
       "top_failures": {
         "HTTP 403": 9,
-        "HTTP 404": 3,
         "segment HTTP 404": 3,
+        "HTTP 404": 2,
         "HTTP 401": 1,
         "segment HTTP 403": 1
       }
@@ -94,13 +93,13 @@
     {
       "file": "kids.m3u",
       "title": "India + Pakistan Kids",
-      "streams_tested": 14,
-      "channels_working": 9,
+      "streams_tested": 13,
+      "channels_working": 8,
       "channels_unverified": 0,
       "kept_previous": false,
       "top_failures": {
         "empty response": 3,
-        "unreachable (timed out) after 3 tries": 1
+        "segment TimeoutError": 1
       }
     },
     {
