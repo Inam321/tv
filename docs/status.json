@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T09:37:16Z",
+  "updated_at": "2026-12-31T09:38:08Z",
   "playlists": [
     {
       "file": "news.m3u",
@@ -9,9 +9,9 @@
       "channels_unverified": 0,
       "kept_previous": false,
       "top_failures": {
-        "segment HTTP 404": 37,
-        "HTTP 403": 36,
-        "HTTP 404": 23,
+        "segment HTTP 404": 38,
+        "HTTP 403": 37,
+        "HTTP 404": 24,
         "HTTP 401": 2,
         "segment HTTP 416": 1
       }
@@ -19,15 +19,15 @@
     {
       "file": "sports.m3u",
       "title": "International Sports",
-      "streams_tested": 569,
-      "channels_working": 259,
+      "streams_tested": 579,
+      "channels_working": 258,
       "channels_unverified": 0,
       "kept_previous": false,
       "top_failures": {
-        "HTTP 403": 48,
-        "unreachable (timed out) after 3 tries": 42,
-        "HTTP 404": 25,
-        "HTTP 429": 17,
+        "HTTP 403": 51,
+        "unreachable (timed out) after 3 tries": 44,
+        "HTTP 429": 25,
+        "HTTP 404": 22,
         "HTTP 400": 13
       }
     },
@@ -39,26 +39,26 @@
       "channels_unverified": 0,
       "kept_previous": false,
       "top_failures": {
-        "HTTP 403": 17,
-        "HTTP 404": 15,
+        "HTTP 403": 16,
+        "HTTP 404": 14,
         "segment HTTP 404": 7,
         "unreachable (timed out) after 3 tries": 4,
-        "no segments in variant": 1
+        "HTTP 503 after 3 tries": 1
       }
     },
     {
       "file": "documentary.m3u",
       "title": "World Documentary & Knowledge",
-      "streams_tested": 360,
-      "channels_working": 170,
+      "streams_tested": 371,
+      "channels_working": 158,
       "channels_unverified": 0,
       "kept_previous": false,
       "top_failures": {
-        "HTTP 429": 49,
-        "unreachable (timed out) after 3 tries": 22,
-        "HTTP 403": 11,
-        "segment HTTP 404": 6,
-        "HTTP 404": 6
+        "HTTP 429": 45,
+        "unreachable (timed out) after 3 tries": 25,
+        "HTTP 404": 16,
+        "HTTP 403": 15,
+        "TimeoutError": 9
       }
     },
     {
@@ -70,9 +70,10 @@
       "kept_previous": false,
       "top_failures": {
         "HTTP 403": 7,
-        "HTTP 404": 5,
-        "segment HTTP 404": 4,
-        "too little data after 3 tries": 1
+        "segment HTTP 404": 5,
+        "HTTP 404": 4,
+        "too little data after 3 tries": 1,
+        "unreachable (timed out) after 3 tries": 1
       }
     },
     {
@@ -84,7 +85,7 @@
       "kept_previous": false,
       "top_failures": {
         "HTTP 403": 9,
-        "segment HTTP 404": 2,
+        "segment HTTP 404": 3,
         "HTTP 404": 2,
         "HTTP 401": 1,
         "segment HTTP 403": 1
@@ -99,7 +100,7 @@
       "kept_previous": false,
       "top_failures": {
         "unreachable (timed out) after 3 tries": 3,
-        "segment HTTP 404": 2
+        "segment empty": 1
       }
     },
     {
