@@ -1,33 +1,33 @@
 {
-  "updated_at": "2026-12-31T09:38:08Z",
+  "updated_at": "2027-01-01T09:56:29Z",
   "playlists": [
     {
       "file": "news.m3u",
       "title": "India + Pakistan News",
       "streams_tested": 640,
-      "channels_working": 294,
+      "channels_working": 298,
       "channels_unverified": 0,
       "kept_previous": false,
       "top_failures": {
-        "segment HTTP 404": 38,
-        "HTTP 403": 37,
-        "HTTP 404": 24,
-        "HTTP 401": 2,
-        "segment HTTP 416": 1
+        "HTTP 403": 38,
+        "HTTP 404": 25,
+        "segment HTTP 404": 24,
+        "segment HTTP 416": 1,
+        "HTTP 451": 1
       }
     },
     {
       "file": "sports.m3u",
       "title": "International Sports",
-      "streams_tested": 579,
-      "channels_working": 258,
+      "streams_tested": 575,
+      "channels_working": 247,
       "channels_unverified": 0,
       "kept_previous": false,
       "top_failures": {
-        "HTTP 403": 51,
-        "unreachable (timed out) after 3 tries": 44,
-        "HTTP 429": 25,
-        "HTTP 404": 22,
+        "HTTP 403": 65,
+        "unreachable (timed out) after 3 tries": 42,
+        "HTTP 404": 31,
+        "HTTP 429": 22,
         "HTTP 400": 13
       }
     },
@@ -35,30 +35,29 @@
       "file": "entertainment.m3u",
       "title": "India + Pakistan Entertainment",
       "streams_tested": 243,
-      "channels_working": 123,
+      "channels_working": 122,
       "channels_unverified": 0,
       "kept_previous": false,
       "top_failures": {
-        "HTTP 403": 16,
-        "HTTP 404": 14,
-        "segment HTTP 404": 7,
-        "unreachable (timed out) after 3 tries": 4,
-        "HTTP 503 after 3 tries": 1
+        "HTTP 403": 19,
+        "HTTP 404": 16,
+        "segment HTTP 404": 4,
+        "unreachable (timed out) after 3 tries": 4
       }
     },
     {
       "file": "documentary.m3u",
       "title": "World Documentary & Knowledge",
-      "streams_tested": 371,
-      "channels_working": 158,
+      "streams_tested": 370,
+      "channels_working": 160,
       "channels_unverified": 0,
       "kept_previous": false,
       "top_failures": {
-        "HTTP 429": 45,
+        "HTTP 429": 48,
+        "HTTP 403": 25,
         "unreachable (timed out) after 3 tries": 25,
-        "HTTP 404": 16,
-        "HTTP 403": 15,
-        "TimeoutError": 9
+        "HTTP 404": 7,
+        "segment HTTP 403": 7
       }
     },
     {
@@ -69,11 +68,10 @@
       "channels_unverified": 0,
       "kept_previous": false,
       "top_failures": {
-        "HTTP 403": 7,
+        "HTTP 403": 10,
+        "HTTP 404": 5,
         "segment HTTP 404": 5,
-        "HTTP 404": 4,
-        "too little data after 3 tries": 1,
-        "unreachable (timed out) after 3 tries": 1
+        "too little data after 3 tries": 1
       }
     },
     {
@@ -85,8 +83,8 @@
       "kept_previous": false,
       "top_failures": {
         "HTTP 403": 9,
+        "HTTP 404": 4,
         "segment HTTP 404": 3,
-        "HTTP 404": 2,
         "HTTP 401": 1,
         "segment HTTP 403": 1
       }
@@ -100,7 +98,7 @@
       "kept_previous": false,
       "top_failures": {
         "unreachable (timed out) after 3 tries": 3,
-        "segment empty": 1
+        "segment HTTP 404": 2
       }
     },
     {
